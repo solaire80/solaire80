@@ -76,7 +76,7 @@
 
 ## 📫 Connect With Me
 
-- 🌐 Portfolio: **https://solaire80.github.io/**
+- 🌐 Portfolio: **https://solaire80.github.io/portfolio/**
 - 💼 LinkedIn: **https://www.linkedin.com/in/moncef-messaoudi-9a3325385**
 - 📧 Email: **messaoudi.moncef80@gmail.com**
 
