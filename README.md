@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Moncef Messaoudi 👋</h1>
 
 <p align="center">
-  Cybersecurity Student • Blue Team & SOC Focus • Algeria 🇩🇿
+  Cybersecurity Student • Blue Team & SOC Focus 
 </p>
 
 ---
@@ -43,9 +43,10 @@ Each lab includes attack simulation, detection logic with actual rule IDs, scree
 
 ## Currently
 
-- 📖 One year remaining in my Senior Technician certificate in Cybersecurity
-- 🧪 Expanding my SOC lab with network traffic analysis, phishing/malware detection labs
-- 🎯 Looking for a junior SOC Analyst role or internship
+-  One year remaining in my Senior Technician certificate in Cybersecurity
+-  Working toward CompTIA Security+
+-  Expanding my SOC lab with network traffic analysis, phishing/malware detection labs
+-  Looking for a junior SOC Analyst role or internship
 
 ---
 
